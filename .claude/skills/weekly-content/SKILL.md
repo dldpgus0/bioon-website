@@ -17,9 +17,10 @@ Reply in Korean. This skill only **makes** content. It never posts or schedules 
   - Posted Tuesday, Friday and Sunday at 19:00 KST.
   - Platforms: Instagram Reels and YouTube Shorts.
 - **Which language goes where (confirmed by the owner on 2026-11-23):**
-  - Instagram: KO and EN as separate posts, with EN 4 hours after KO.
+  - Instagram: KO and EN as separate posts, with EN 4 hours after KO. **Every Instagram set is a trio: KO → term post → EN** (term post 30 minutes after KO), so each grid row is one topic. This applies to card news and to shorts. The owner pointed out on 2026-11-30 that the 11/30 batch had no term posts.
   - YouTube: KO and EN as separate Shorts, with EN 4 hours after KO.
   - LinkedIn: the BIO:ON page only, with KO and EN as separate posts and EN 4 hours after KO.
+  - **Exception for card news (owner, 2026-12-02):** the EN card news post goes out at **08:30 UK time** on the KO post's Korean date (17:30 KST), on Instagram and LinkedIn, not 4 hours after KO.
 - **Card news design folder (on the owner's PC):** `C:\Users\yaehy\OneDrive\Desktop\BIO.ON`
 - **Output folder:** `content-out/<next Monday YYYY-MM-DD>/` inside this repository. Don't commit it, because it holds large media files.
 
@@ -38,6 +39,21 @@ Read the plan first. Each week fills the same five slots; the plan's row for the
 - Pick series topics that are not yet used (see the plan's series list) and connect them to this week's news where possible.
 - The cartoon history shorts (Mon/Wed/Sat, `dev/bioon-shorts/IDEAS_*.md`) run separately. Don't put the same topic in both in the same week.
 - Keep a `content-out/<date>/PROGRESS.md` checklist and update it after every step, so the work can resume after a usage limit (a session cron re-reads it).
+
+## 0.5 Last week's results (do this first)
+
+The owner gets a planning email every Friday 19:00 UK (cloud routine "BIO:ON weekly mail"), but that email can't see account statistics. Collect them here, in the owner's logged-in Chrome (Claude in Chrome), for everything posted in the last 7 days. **Read only**: change no settings or posts, and never type a password. If a page asks for a login or is blocked, note it and move on.
+
+- **Instagram** (Meta Business Suite > Insights / Content): reach, plays (reels), likes, comments, saves, shares and follows per post.
+- **YouTube** (YouTube Studio > Analytics / Content): views, average view duration or % viewed, likes and subscribers gained per Short.
+- **LinkedIn** (BIO:ON page analytics): impressions, reactions, comments, reposts and clicks per post.
+- **Stibee** (latest KO and EN sends): open rate, click rate and unsubscribes.
+
+Write `content-out/<date>/report.md` and put it at the top of `review.html`:
+- one table per platform: post, language, posted date and time, key numbers
+- compared with the ~300 views baseline in `BIO.ON/cardnews/posting-log.md` and with last week's report, if there is one
+- three lines: what worked, what didn't, the likely reason (hook, length, time, topic, format)
+- 1–3 changes to try, applied to this week's content where they fit (say where in the report)
 
 ## 1. Pick the news
 
@@ -71,6 +87,17 @@ Read the plan first. Each week fills the same five slots; the plan's row for the
   - `content-out/<date>/cardnews/<slug>/ko/cards/*.html` and `ko/verify/*.png`, with the same layout under `en/`
   - `caption-ko.txt` and `caption-en.txt`: caption text, 5–8 hashtags and source lines
   - `caption-linkedin-ko.txt` and `caption-linkedin-en.txt`: 3–5 lines plus a source link
+
+## 3.5 Term posts (one per card news episode and one per short)
+
+Every card news episode and every short gets one term post for Instagram only (not LinkedIn or YouTube). It goes between the KO and EN posts.
+- Pick a term the episode or short explains or depends on. It must not already be in `BIO.ON/cardnews/posting-log.md`.
+- Number term posts in posting order. Continue from the highest number in the posting log, and check numbers the cartoon shorts have already taken.
+- Use the existing clean term design. Write `BIO.ON/cardnews/episodes/_content-term-<slug>-clean.js` with the Write tool (copy the newest one), then run `node _gen-term-clean.js ./_content-term-<slug>-clean.js` from `cardnews/episodes`.
+- Render **one card per call**, because `-File` passes a comma list as a single string: `powershell -ExecutionPolicy Bypass -File cardnews/episodes/_render-v2.ps1 <folder>\terms -Cards body1` (then body2, body3, and cta last). Open every PNG.
+- Facts on the term cards come only from this week's checked sources, and the source line names them.
+- Write the caption to `<folder>/terms/caption.txt`: a KO and EN hook, a KO paragraph, an EN paragraph, the save line in both languages, sources and 5–6 hashtags.
+- Add a row to `posting-log.md` for each trio (status `drafted`). List the term posts on the review page and in `schedule.md` as T<no>.
 
 ## 4. Short videos (3 × KO/EN)
 
@@ -108,6 +135,7 @@ Read the plan first. Each week fills the same five slots; the plan's row for the
 
 ## 7. Report (Korean, short)
 
+- Last week's results in 3 lines (from `report.md`) and the changes applied this week
 - The 3 newsletter stories, with their sources
 - Which story each card news episode and video covers
 - Facts left out because they couldn't be confirmed

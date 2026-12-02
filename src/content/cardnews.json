@@ -1,5 +1,165 @@
 [
   {
+    "slug": "2026-12-10-adc-dictionary",
+    "date": "2026-12-10",
+    "title": "항체에 항암제를 붙이면? 모달리티 사전 ① ADC",
+    "summary": "ADC는 항체, 링커, 페이로드 세 부분으로 된 약이에요. 같은 HER2 항체에 다른 약을 단 엔허투는 T-DM1보다 재발·사망 위험을 53% 낮췄어요.",
+    "tags": [
+      "ADC",
+      "엔허투",
+      "모달리티 사전"
+    ],
+    "cards": [
+      {
+        "src": "/cardnews/2026-12-10-adc-dictionary/01.webp",
+        "alt": "항체에 항암제를\n붙이면?\nADC(항체-약물 접합체), 엔허투로 쉽게 봐요\nBIO:ON 모달리티 사전 ① · 신약의 종류를 하나씩"
+      },
+      {
+        "src": "/cardnews/2026-12-10-adc-dictionary/02.webp",
+        "alt": "ADC는\n세 부분\nBIO:ON 모달리티 사전 · 2026.12.10\nADC는 암세포를 찾는 항체에 강한 항암제를 매단 약이에요.\n항체\n암세포 표면의 표적(예: HER2)을 찾아 붙어요\n링커\n항체와 약을 잇는 연결고리예요\n페이로드\n항체가 실어 나르는 항암제예요"
+      },
+      {
+        "src": "/cardnews/2026-12-10-adc-dictionary/03.webp",
+        "alt": "같은 항체에\n다른 약을 달면\n엔허투 · 다이이찌산쿄·AZ\n페이로드 DXd\n−53%\n수술 뒤 암이 남은 HER2 유방암에서 재발·사망 위험을 T-DM1보다 53% 낮췄어요. 3년 92.4%가 재발 없이 지냈어요.\nT-DM1 (캐싸일라)\n페이로드 DM1\n비교 대상\n같은 HER2 항체(트라스투주맙)에 다른 약을 단 ADC예요. 3년 83.7%가 재발 없이 지냈어요."
+      },
+      {
+        "src": "/cardnews/2026-12-10-adc-dictionary/04.webp",
+        "alt": "빅파마가\nADC에 건 돈\n화이자, 시젠 인수\n430억 달러\n머크×다이이찌 (최대)\n220억 달러\n리가켐→J&J (최대)\n17억 달러\n430억 달러\n화이자가 ADC 회사 시젠을 사는 데 쓴 돈이에요 (2023)\n머크, 2년 동안\n55억\n달러\n리가켐 계약금\n1억\n달러\n엔허투 적응증\n미국\n9개\n출처: Biopharma Dive (2023.10.20) · 리가켐(당시 레고켐) 보도자료 (2023.12.25) · 다이이찌산쿄 보도자료 (2026.5.15)"
+      },
+      {
+        "src": "/cardnews/2026-12-10-adc-dictionary/05.webp",
+        "alt": "그래서\n우리에겐?\n환자\n약을 암세포로 보내는 설계\n그래도 엔허투엔 간질성 폐질환 경고가 있어요\n업계\n한국 바이오도 ADC를 수출해요\n리가켐 LCB84(TROP2), J&J에 최대 17억 달러\n커리어\n항체와 화학을 잇는 일\n링커·페이로드 화학과 생산(CMC)이 함께 필요해요"
+      },
+      {
+        "src": "/cardnews/2026-12-10-adc-dictionary/06.webp",
+        "alt": "ADC 뉴스,\n네 가지만 보세요\n포인트 01\n표적\nHER2, TROP2처럼 어떤 암세포 표지를 노리나\n포인트 02\n페이로드\n어떤 항암제를 싣나 (엔허투는 DXd)\n포인트 03\n링커\n언제, 어디서 약이 풀리게 만들었나\n포인트 04\n비교 상대\n기존 약(예: T-DM1)보다 나은 숫자가 있나"
+      },
+      {
+        "src": "/cardnews/2026-12-10-adc-dictionary/07.webp",
+        "alt": "이런 카드뉴스,\n매주 받아보고 싶다면?\nbio.on_insight\nBIO:ON Insight | 바이오온 인사이트\n팔로우"
+      }
+    ],
+    "en": {
+      "title": "Chemo on an antibody? Modality dictionary #1: ADC",
+      "summary": "An ADC has three parts: antibody, linker and payload. With the same HER2 antibody, Enhertu cut the risk of recurrence or death by 53% vs T-DM1.",
+      "tags": [
+        "ADC",
+        "Enhertu",
+        "Modality dictionary"
+      ],
+      "cards": [
+        {
+          "src": "/cardnews/2026-12-10-adc-dictionary/en-01.webp",
+          "alt": "Chemo on\nan antibody?\nAntibody-drug conjugates (ADCs), explained with Enhertu\nBIO:ON modality dictionary #1 · one drug type at a time"
+        },
+        {
+          "src": "/cardnews/2026-12-10-adc-dictionary/en-02.webp",
+          "alt": "An ADC has\nthree parts\nBIO:ON modality dictionary · Dec 10, 2026\nAn ADC hangs a potent cancer drug on an antibody that finds cancer cells.\nAntibody\nFinds and binds a target on the cancer cell (e.g. HER2)\nLinker\nThe chain that ties the drug to the antibody\nPayload\nThe cancer drug the antibody carries"
+        },
+        {
+          "src": "/cardnews/2026-12-10-adc-dictionary/en-03.webp",
+          "alt": "Same antibody,\ndifferent payload\nEnhertu · Daiichi Sankyo, AZ\nPayload: DXd\n−53%\nCut the risk of recurrence or death by 53% vs T-DM1 after surgery. 92.4% free of invasive disease at 3 years.\nT-DM1 (Kadcyla)\nPayload: DM1\nComparator\nThe same HER2 antibody (trastuzumab) carrying a different drug. 83.7% at 3 years."
+        },
+        {
+          "src": "/cardnews/2026-12-10-adc-dictionary/en-04.webp",
+          "alt": "What big pharma\nbet on ADCs\nPfizer buys Seagen\n$43B\nMerck × Daiichi, up to\n$22B\nLigaChem → J&J, up to\n$1.7B\n$43B\nWhat Pfizer paid to buy ADC maker Seagen (2023)\nMERCK, 2 YEARS\n$5.5B\nLIGACHEM UPFRONT\n$100M\nENHERTU US USES\nSources: Biopharma Dive (20 Oct 2023) · LigaChem (then LegoChem) release (25 Dec 2023) · Daiichi Sankyo release (15 May 2026)"
+        },
+        {
+          "src": "/cardnews/2026-12-10-adc-dictionary/en-05.webp",
+          "alt": "Why it\nmatters\nPatients\nBuilt to aim the drug at cancer\nEnhertu still carries a lung-disease warning\nIndustry\nKorea exports ADCs too\nLigaChem's TROP2 ADC LCB84: up to $1.7B from J&J\nCareers\nWhere biology meets chemistry\nlinker and payload chemists, CMC teams"
+        },
+        {
+          "src": "/cardnews/2026-12-10-adc-dictionary/en-06.webp",
+          "alt": "Reading ADC news:\nfour checks\nCHECK 01\nTarget\nWhich marker does it aim at: HER2, TROP2?\nCHECK 02\nPayload\nWhat drug does it carry? (Enhertu: DXd)\nCHECK 03\nLinker\nWhen and where is the drug released?\nCHECK 04\nComparator\nDoes it beat the current drug (e.g. T-DM1)?"
+        },
+        {
+          "src": "/cardnews/2026-12-10-adc-dictionary/en-07.webp",
+          "alt": "Want news cards like these\nevery week?\nbio.on_insight\nBIO:ON Insight | Biotech news, made simple\nFollow"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "2026-12-07-sanofi-insmed",
+    "date": "2026-12-07",
+    "title": "사노피가 산 410억 달러 회사, 인스메드",
+    "summary": "사노피가 인스메드를 주당 175달러, 총 약 410억 달러(보도 전 주가 대비 약 46% 웃돈)에 사기로 했어요. 핵심은 기관지확장증 첫 치료제 브린수프리예요.",
+    "tags": [
+      "사노피",
+      "인수합병",
+      "BD"
+    ],
+    "cards": [
+      {
+        "src": "/cardnews/2026-12-07-sanofi-insmed/01.webp",
+        "alt": "사노피가 산\n410억 달러 회사\n출시 1년여 만에 매출 10억 달러를 넘긴 폐 질환 약, 브린수프리\nBIO:ON 뉴스 · 사노피 × 인스메드"
+      },
+      {
+        "src": "/cardnews/2026-12-07-sanofi-insmed/02.webp",
+        "alt": "410억 달러,\n한 줄씩\nBIO:ON 뉴스 · 2026.11.24 발표\n사노피가 미국 바이오텍 인스메드를 통째로 사기로 했어요.\n가격\n주당 175달러 현금, 총 약 410억 달러\n웃돈\n보도 전날 주가보다 약 46% 더 얹어 줘요\n마무리\n주주·규제 승인을 거쳐 2027년 상반기 목표"
+      },
+      {
+        "src": "/cardnews/2026-12-07-sanofi-insmed/03.webp",
+        "alt": "사노피가\n산 약\n브린수프리 · 기관지확장증\n이미 팔고 있는 약\n10.9억 달러\n2025년 8월 미국 출시 뒤 2026년 9월까지 매출. 이 병에 처음이자 유일하게 승인된 치료제예요.\nTPIP · 폐동맥고혈압 등\n아직 3상 중인 후보\n승인 전\n하루 한 번 흡입하는 약으로 개발 중이고, 아직 어느 나라에서도 허가받지 않았어요."
+      },
+      {
+        "src": "/cardnews/2026-12-07-sanofi-insmed/04.webp",
+        "alt": "얹어 준 웃돈\n46%\n보도 전날 주가\n100으로 보면\n사노피 제시가 175달러\n146 (+46%)\n46%\n보도 전날(11/18) 주가보다 얹어 준\n웃돈(인수 프리미엄)이에요\n주당 가격\n175달러\n현금\n총액\n약 410억\n달러\n완료 목표\n2027년\n상반기\n출처: 사노피·인스메드 보도자료 (2026.11.24, 미국 SEC 공시)"
+      },
+      {
+        "src": "/cardnews/2026-12-07-sanofi-insmed/05.webp",
+        "alt": "그래서\n우리에겐?\n환자\n기관지확장증의 첫 치료제\n미국·EU·영국·일본에서 승인된 약이에요\n업계\n사노피, 호흡기 분야 넓히기\n보도자료가 꼽은 이유: 중장기 성장과 파이프라인\n커리어\n46% 웃돈을 계산한 BD\n매출 전망과 위험을 숫자로 바꾸는 일이에요"
+      },
+      {
+        "src": "/cardnews/2026-12-07-sanofi-insmed/06.webp",
+        "alt": "거래가 끝나기 전\n볼 것 네 가지\n포인트 01\n주주 투표\n인스메드 주주가 승인해야 거래가 끝나요\n포인트 02\n규제 심사\n미국 등 승인을 거쳐 2027년 상반기 완료 목표\n포인트 03\n아리케이스\nMAC 폐질환 확대 신청, 9월 FDA 우선심사 접수\n포인트 04\nTPIP\n특발성 폐섬유증 3상은 2027년 상반기 시작 계획"
+      },
+      {
+        "src": "/cardnews/2026-12-07-sanofi-insmed/07.webp",
+        "alt": "이런 카드뉴스,\n매주 받아보고 싶다면?\nbio.on_insight\nBIO:ON Insight | 바이오온 인사이트\n팔로우"
+      }
+    ],
+    "en": {
+      "title": "Sanofi paid $41B for Insmed",
+      "summary": "Sanofi agreed to buy Insmed for $175 a share, about $41B (a ~46% premium). The prize is Brinsupri, the first approved treatment for bronchiectasis.",
+      "tags": [
+        "Sanofi",
+        "M&A",
+        "BD"
+      ],
+      "cards": [
+        {
+          "src": "/cardnews/2026-12-07-sanofi-insmed/en-01.webp",
+          "alt": "Sanofi paid $41B\nfor this company\nA lung drug that passed $1B in sales just over a year after launch: Brinsupri\nBIO:ON News · Sanofi × Insmed"
+        },
+        {
+          "src": "/cardnews/2026-12-07-sanofi-insmed/en-02.webp",
+          "alt": "$41 billion,\nline by line\nBIO:ON News · announced Nov 24, 2026\nSanofi has agreed to buy US biotech Insmed outright.\nPrice\n$175 a share in cash, about $41B in total\nPremium\nAbout 46% above the price before the news broke\nClosing\nExpected in H1 2027, after shareholder and regulatory approval"
+        },
+        {
+          "src": "/cardnews/2026-12-07-sanofi-insmed/en-03.webp",
+          "alt": "What Sanofi\nis buying\nBrinsupri · bronchiectasis\nAlready on sale\n$1.09B\nSales from the US launch in Aug 2025 to Sept 2026. The first and only approved treatment for the disease.\nTPIP · PAH and more\nStill in phase 3\nNot approved\nA once-daily inhaled drug in development, not yet approved anywhere."
+        },
+        {
+          "src": "/cardnews/2026-12-07-sanofi-insmed/en-04.webp",
+          "alt": "The premium:\n46%\nPrice on 18 Nov\nSanofi's $175 offer\n146 (+46%)\n46%\nThe premium over Insmed's price on 18 Nov,\nthe day before reports of a deal\nPER SHARE\n$175\ncash\nTOTAL\n~$41B\nCLOSING\nH1\nSource: Sanofi and Insmed press release (24 Nov 2026, SEC filing)"
+        },
+        {
+          "src": "/cardnews/2026-12-07-sanofi-insmed/en-05.webp",
+          "alt": "Why it\nmatters\nPatients\nThe first drug for bronchiectasis\napproved in the US, EU, UK and Japan\nIndustry\nSanofi widens its respiratory reach\nthe stated reason: mid- to long-term growth\nCareers\nBD priced a 46% premium\nturning sales forecasts and risk into a number"
+        },
+        {
+          "src": "/cardnews/2026-12-07-sanofi-insmed/en-06.webp",
+          "alt": "Before the deal\ncloses\nWATCH 01\nShareholder vote\nInsmed shareholders must approve the deal\nWATCH 02\nRegulators\nUS and other approvals, aiming for H1 2027\nWATCH 03\nArikayce\nFDA priority review for MAC lung disease, accepted in Sept\nWATCH 04\nTPIP\nA phase 3 in IPF is planned for H1 2027"
+        },
+        {
+          "src": "/cardnews/2026-12-07-sanofi-insmed/en-07.webp",
+          "alt": "Want news cards like these\nevery week?\nbio.on_insight\nBIO:ON Insight | Biotech news, made simple\nFollow"
+        }
+      ]
+    }
+  },
+  {
     "slug": "2026-12-03-licence-vs-acquisition",
     "date": "2026-12-03",
     "title": "약만 빌릴까, 회사째 살까? 라이선스 vs 인수",

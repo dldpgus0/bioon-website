@@ -25,6 +25,8 @@ Reply in Korean. This skill controls the owner's browser and posts content publi
 2. **Instagram card news and Reels → Meta Business Suite** (business.facebook.com > Planner/Content)
    - Card news: create a post, upload the PNGs in the order 01, 02, …, enter the caption, then schedule.
    - Reels: create a reel, upload the mp4 and the cover image, enter the caption, then schedule.
+   - **Term posts (T rows):** schedule each one as a trio, KO → term post (30 minutes after KO) → EN. Upload the four `terms/verify` PNGs in the order body1 → body2 → body3 → cta, with `terms/caption.txt`. If the term post is missing for a KO/EN pair, stop and tell the owner.
+   - Afterwards, check that every item is in Business Suite's scheduled list. That list doesn't show posts scheduled on instagram.com itself; check those on instagram.com/scheduled_content/ while signed in as bio.on_insight.
 3. **YouTube Shorts → YouTube Studio** (studio.youtube.com)
    - Upload the video and enter the title and description. Select **Not made for kids**, then in Visibility choose **Schedule** and set the date and time.
 4. **LinkedIn card news → the BIO:ON page** (post as the page, not the personal profile)
@@ -38,6 +40,7 @@ Reply in Korean. This skill controls the owner's browser and posts content publi
 ## Recording and reporting
 
 - For each item in `schedule.md`, change its status to **예약됨 (<platform>, <KST time>)**. If you can see a scheduled-post link or ID, record it too.
+- In `BIO.ON/cardnews/posting-log.md`, change each trio's status to `scheduled`, with the times.
 - Report in Korean:
   - The list of scheduled items (platform, language, date and time), including when each one goes live on the website, with the PR link
   - Items that failed or were skipped, and why

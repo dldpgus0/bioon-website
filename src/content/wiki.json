@@ -591,6 +591,41 @@
       "type": "drug",
       "ko": "OLN324",
       "en": "OLN324"
+    },
+    "sanofi": {
+      "type": "company",
+      "ko": "사노피",
+      "en": "Sanofi"
+    },
+    "insmed": {
+      "type": "company",
+      "ko": "인스메드",
+      "en": "Insmed"
+    },
+    "brinsupri": {
+      "type": "drug",
+      "ko": "브린수프리",
+      "en": "Brinsupri"
+    },
+    "shionogi": {
+      "type": "company",
+      "ko": "시오노기",
+      "en": "Shionogi"
+    },
+    "f2g": {
+      "type": "company",
+      "ko": "F2G",
+      "en": "F2G"
+    },
+    "olorofim": {
+      "type": "drug",
+      "ko": "올로로핌",
+      "en": "olorofim"
+    },
+    "velexbru": {
+      "type": "drug",
+      "ko": "벨렉스브루",
+      "en": "Velexbru"
     }
   },
   "stories": {
@@ -1357,6 +1392,38 @@
           "jnj",
           "ollin",
           "oln324"
+        ]
+      }
+    ],
+    "2026-12-08": [
+      {
+        "cat": "pipeline",
+        "ko": "사노피, 인스메드를 약 $41B에 인수… 웃돈 약 46%",
+        "en": "Sanofi to buy Insmed for about $41B, a premium of about 46%",
+        "entities": [
+          "sanofi",
+          "insmed",
+          "brinsupri"
+        ]
+      },
+      {
+        "cat": "pipeline",
+        "ko": "시오노기, F2G를 선급 $800M·최대 $1.55B에 인수… FDA 보완 요구 받았던 항진균제",
+        "en": "Shionogi to buy F2G for $800M upfront, up to $1.55B, for an antifungal the FDA once sent back",
+        "entities": [
+          "shionogi",
+          "f2g",
+          "olorofim"
+        ]
+      },
+      {
+        "cat": "fda",
+        "ko": "FDA, 오노 벨렉스브루 뇌 림프종에 가속 승인… 환자 47명 단일군 시험",
+        "en": "FDA grants accelerated approval to Ono's Velexbru for brain lymphoma on a 47-patient trial",
+        "entities": [
+          "ono",
+          "velexbru",
+          "fda"
         ]
       }
     ]

@@ -25,12 +25,22 @@ Reply in Korean. This skill controls the owner's browser and posts content publi
 2. **Instagram card news and Reels → Meta Business Suite** (business.facebook.com > Planner/Content)
    - Card news: create a post, upload the PNGs in the order 01, 02, …, enter the caption, then schedule.
    - Reels: create a reel, upload the mp4 and the cover image, enter the caption, then schedule.
-   - **Term posts (T rows):** schedule each one as a trio, KO → term post (30 minutes after KO) → EN. Upload the four `terms/verify` PNGs in the order body1 → body2 → body3 → cta, with `terms/caption.txt`. If the term post is missing for a KO/EN pair, stop and tell the owner.
+   - **From the 12/14-week batch (owner, 2026-12-02): Instagram is Korean only.** Term posts go only with card news (C1, C2) and series A and B shorts: KO post, then the term post 30 minutes later. Cartoon, S1, S2 and S3 reels go up alone. Don't put English posts on Instagram. Up to 12/13 the old trio KO → term → EN stays as already scheduled.
+   - **Term posts (T rows):** upload the four `terms/verify` PNGs in the order body1 → body2 → body3 → cta, with `terms/caption.txt`. If C1, C2, series A or series B has no term post, stop and tell the owner.
+   - If instagram.com asks for a login, use Business Suite (Create post / Create reel). It works without the instagram.com session. Steps that worked on 2026-12-02:
+     - Patch `HTMLInputElement.prototype.click` to catch the file input the Add button creates.
+     - For videos over 10 MB, put the chunks together **before** clicking Add Video, then set the File on the caught input in the same script. The input stops listening if you wait.
+     - For reels, choose **Schedule** in Share (the default is Share now).
+     - Business Suite has no AI-label switch for reels.
    - Afterwards, check that every item is in Business Suite's scheduled list. That list doesn't show posts scheduled on instagram.com itself; check those on instagram.com/scheduled_content/ while signed in as bio.on_insight.
-3. **YouTube Shorts → YouTube Studio** (studio.youtube.com)
-   - Upload the video and enter the title and description. Select **Not made for kids**, then in Visibility choose **Schedule** and set the date and time.
-4. **LinkedIn card news → the BIO:ON page** (post as the page, not the personal profile)
-   - Make separate KO and EN posts: upload the card images (or a PDF made from them) with `caption-linkedin-ko.txt` / `caption-linkedin-en.txt`, then use the clock icon to schedule.
+3. **YouTube Shorts → YouTube Studio** (studio.youtube.com, the BIO:ON Insight channel)
+   - **From the 12/14-week batch, Korean Shorts only**, one a day at 19:00 KST (10:00 UK; the scheduler shows GMT+0000).
+   - Upload the video and enter the title and description. Select **Not made for kids** and set altered content to **No**, then in Visibility choose **Schedule** and set the date and time.
+   - After clicking 예약, a "콘텐츠를 아직 검토 중입니다" notice may appear: press 확인, then wait for "동영상 예약됨".
+   - Don't leave the page while the upload runs; a "Leave site?" prompt means it hasn't finished.
+4. **LinkedIn → the BIO:ON page** (post as the page, not the personal profile)
+   - Card news: separate KO and EN posts. Upload the card images (or a PDF made from them) with `caption-linkedin-ko.txt` / `caption-linkedin-en.txt`, then use the clock icon to schedule. EN goes at 08:30 UK on the KO post's Korean date.
+   - **From the 12/14-week batch:** the English cut of each short goes up as a LinkedIn video post at 08:30 UK the day after the Korean short. Use `caption-en.txt` shortened to 3–5 lines plus a source link.
 5. **The website (bioon-website)**: put the week's approved newsletter and card news on the site now. The site keeps each one hidden until its time and then shows it by itself, so nothing needs doing on the day.
    - Newsletter: the `publish-issue` skill, part A, with `newsletter/BIO.ON Insight KO|EN #<n>.html`. The issue appears at 08:00 on its date (KO Korean time, EN UK time), when Stibee sends it.
    - Card news: the `publish-cardnews` skill with `cardnews/<slug>/ko` and `/en` (the `verify/` PNGs are used as they are). Use `--date` = the KO Instagram post date and `--issue` = this week's issue slug when the episode is based on it. It appears at 08:30 Korean time on that date. If the post time in `schedule.md` is different, add `--publish-at`.

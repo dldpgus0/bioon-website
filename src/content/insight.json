@@ -828,5 +828,35 @@
       "J&J×올린"
     ],
     "sourceFile": "BIO.ON Insight KO #27.html"
+  },
+  {
+    "lang": "en",
+    "originalNumber": 28,
+    "number": 28,
+    "date": "2026-12-08",
+    "slug": "2026-12-08",
+    "title": "How sure do you need to be before you pay?",
+    "summary": "Sanofi paid a 46% premium for a drug already selling, Shionogi paid $800M upfront for an antifungal the FDA once sent back, and the FDA approved a drug on 47 patients. How sure do you need to be?",
+    "tags": [
+      "Sanofi × Insmed",
+      "Shionogi × F2G",
+      "Ono's Velexbru"
+    ],
+    "sourceFile": "BIO.ON Insight EN #28.html"
+  },
+  {
+    "lang": "ko",
+    "originalNumber": 28,
+    "number": 28,
+    "date": "2026-12-08",
+    "slug": "2026-12-08",
+    "title": "얼마나 확실해야 돈을 낼까?",
+    "summary": "사노피는 이미 팔리는 약에 웃돈 46%를, 시오노기는 FDA 보완 요구를 받았던 항진균제에 선급금 $800M을, FDA는 환자 47명 데이터로 가속 승인을 냈어요. 얼마나 확실해야 돈을 낼까요",
+    "tags": [
+      "사노피×인스메드",
+      "시오노기×F2G",
+      "오노 벨렉스브루"
+    ],
+    "sourceFile": "BIO.ON Insight KO #28.html"
   }
 ]

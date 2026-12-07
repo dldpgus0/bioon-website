@@ -1660,5 +1660,87 @@
       "macular degeneration",
       "Vabysmo"
     ]
+  },
+  "2026-12-08": {
+    "topics": [
+      "bd",
+      "regulatory",
+      "oncology",
+      "specialty"
+    ],
+    "roles": [
+      "bd",
+      "ra",
+      "clinical",
+      "access"
+    ],
+    "summary": {
+      "ko": [
+        "사노피가 비낭포성 섬유증 기관지확장증 치료제 브린수프리(출시 후 매출 $1.09B)를 가진 인스메드를 주당 $175 현금, 약 $41B에 인수하기로 했어요(인수 보도 전날 종가 대비 웃돈 약 46%).",
+        "시오노기가 영국 F2G를 선급금 $800M, FDA 허가·미국 매출 조건부 최대 $750M을 더해 최대 $1.55B에 인수해요. 항진균제 올로로핌은 2023년 FDA 보완 요구를 받았고, 3상 OASIS에서 42일 사망률 23.8% 대 24.3%로 비열등성을 보였어요.",
+        "FDA가 오노·디시페라의 벨렉스브루(티라브루티닙)를 원발성 중추신경계 림프종(PCNSL)에 가속 승인했어요(단일군 2상 47명, 반응률 68%). 한국 식약처는 2021년 11월에 먼저 허가했어요."
+      ],
+      "en": [
+        "Sanofi agreed to buy Insmed, maker of bronchiectasis drug Brinsupri ($1.09B in sales since launch), for $175 a share in cash, about $41B (a premium of about 46% to the close before deal reports).",
+        "Shionogi will buy UK biotech F2G for $800M upfront plus up to $750M tied to FDA approval and US sales, up to $1.55B. Its antifungal olorofim got an FDA complete response letter in 2023 and was non-inferior in phase 3 OASIS (day-42 mortality 23.8% vs 24.3%).",
+        "The FDA granted accelerated approval to Ono and Deciphera's Velexbru (tirabrutinib) for primary CNS lymphoma on a 47-patient single-arm phase 2 (68% response). Korea's MFDS approved it first, in November 2021."
+      ]
+    },
+    "questions": {
+      "ko": [
+        "인수 프리미엄은 사는 쪽이 무엇을 확신한다는 뜻인가요?",
+        "선급금과 조건부 대가를 나누면 사는 쪽과 파는 쪽의 위험이 어떻게 달라지나요?",
+        "가속 승인은 일반 허가와 무엇이 다르고, 확증 시험이 왜 필요한가요?"
+      ],
+      "en": [
+        "What does an acquisition premium say about what the buyer is sure of?",
+        "How does splitting a deal into upfront and contingent payments change the risk for buyer and seller?",
+        "How is accelerated approval different from regular approval, and why is a confirmatory trial needed?"
+      ]
+    },
+    "keywords": [
+      "사노피",
+      "Sanofi",
+      "인스메드",
+      "Insmed",
+      "브린수프리",
+      "Brinsupri",
+      "브렌소카팁",
+      "brensocatib",
+      "기관지확장증",
+      "bronchiectasis",
+      "인수 프리미엄",
+      "acquisition premium",
+      "시오노기",
+      "Shionogi",
+      "F2G",
+      "올로로핌",
+      "olorofim",
+      "항진균제",
+      "antifungal",
+      "아스페르길루스증",
+      "aspergillosis",
+      "OASIS",
+      "CRL",
+      "조건부 대가",
+      "contingent payment",
+      "오노",
+      "Ono",
+      "디시페라",
+      "Deciphera",
+      "벨렉스브루",
+      "Velexbru",
+      "티라브루티닙",
+      "tirabrutinib",
+      "PCNSL",
+      "중추신경계 림프종",
+      "CNS lymphoma",
+      "BTK",
+      "가속 승인",
+      "accelerated approval",
+      "PROSPECT",
+      "식약처",
+      "MFDS"
+    ]
   }
 }

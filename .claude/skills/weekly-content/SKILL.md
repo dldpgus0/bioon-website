@@ -13,15 +13,10 @@ Reply in Korean. This skill only **makes** content. It never posts or schedules 
 - **Card news:** 2 a week (C1 news, C2 series), each in KO and EN.
   - Posted Monday and Thursday at 08:30 KST.
   - Platforms: Instagram (KO only) and the LinkedIn BIO:ON page (KO and EN).
-- **Short video (from the 12/14-week batch, owner 2026-12-02, 4-week test):** one Korean short **every day at 19:00 KST**, cartoon 3D format. These are the week's 7 shorts:
-  - Mon and Sat: cartoon drug-history shorts (`dev/bioon-shorts/IDEAS_*.md`)
-  - Tue: S1 1분 뉴스
-  - Wed: series A "이 약 없으면 몸에서 일어나는 일"
-  - Thu: series B "제약회사 ○○ 직무: 하는 일·연봉"
-  - Fri: S2 설명·VS
-  - Sun: S3 한국 바이오
+- **Short video (owner, 2026-12-08; replaces the daily shorts):** **3 Korean shorts a week, Monday, Wednesday and Friday at 19:00 KST**, cartoon 3D format. Pick the three from these types (step 0): cartoon drug history (`dev/bioon-shorts/IDEAS_*.md`), series A "이 약 없으면 몸에서 일어나는 일", series B "제약회사 ○○ 직무: 하는 일·연봉", S1 1분 뉴스, S2 설명·VS, S3 한국 바이오.
   - Platforms: Instagram Reels and YouTube Shorts in **Korean only**. The English cut goes to LinkedIn only.
-  - Until 12/13 the older rule applies: 3 a week in KO and EN.
+  - Already made for the 12/21 week: series B 임상개발, S2 CAR-T vs 이중항체, S3 에이비엘바이오 (each needs the 3D-props rework before it goes out).
+- **Long-form (owner, 2026-12-08):** one Korean long-form video **every Sunday** (from 12/20). Not made by this skill unless the owner asks; keep the Sunday slot in `schedule.md`.
 - **Which language goes where (owner, 2026-12-02; replaces the 2026-11-23 split from the 12/14-week batch):**
   - Instagram: **Korean only.** Term posts go only with **card news (C1, C2) and series A and B shorts** (owner, 2026-12-02): KO post → term post 30 minutes later. The other shorts go up alone. Never skip a term post that belongs to one of those four sets.
   - YouTube: **Korean only**, one channel and one language.
@@ -39,17 +34,23 @@ Read the plan first (its 2026-12-02 box at the top overrides older rows). Each w
 |---|---|---|
 | C1 card news | Mon 08:30 | **News**: the most visual newsletter story of the week |
 | C2 card news | Thu 08:30 | **Series**: 모달리티 사전 / VS / 숫자로 보는 / 일정·결산 (from the plan) |
-| S1 short | Tue 19:00 | **1분 뉴스**: one deal, approval or trial result of the week |
-| SA short | Wed 19:00 | **이 약 없으면 몸에서 일어나는 일**: one drug and what the body does without it. Facts only from NHS, FDA labels or textbook-level sources. No dosing or treatment advice. |
-| SB short | Thu 19:00 | **제약회사 ○○ 직무: 하는 일·연봉**: one job. Pay only from a sourced figure, such as a company's average salary in its DART business report, and say what the figure is. Never present it as the job's salary. |
-| S2 short | Fri 19:00 | **설명 / VS**: the same topic as C2, as a video |
-| S3 short | Sun 19:00 | **한국 바이오**: a Korean company story |
-| Cartoon | Mon, Sat 19:00 | drug-history shorts from `dev/bioon-shorts/IDEAS_*.md`, made with the week |
+| Short ① | Mon 19:00 | one of the short types below |
+| Short ② | Wed 19:00 | one of the short types below |
+| Short ③ | Fri 19:00 | one of the short types below |
+| Long-form | Sun 19:00 | weekly Korean long-form (owner decides the topic) |
+
+Short types (the plan's row for the week says which three):
+- **Cartoon**: drug-history shorts from `dev/bioon-shorts/IDEAS_*.md`.
+- **S1 1분 뉴스**: one deal, approval or trial result of the week.
+- **Series A 이 약 없으면 몸에서 일어나는 일**: one drug and what the body does without it. Facts only from NHS, FDA labels or textbook-level sources. No dosing or treatment advice.
+- **Series B 제약회사 ○○ 직무: 하는 일·연봉**: one job. Pay only from a sourced figure, such as a company's average salary in its DART business report, and say what the figure is. Never present it as the job's salary.
+- **S2 설명 / VS**: the same topic as C2, as a video.
+- **S3 한국 바이오**: a Korean company story.
 
 - Pick series topics that are not yet used (see the plan's series list) and connect them to this week's news where possible.
 - Don't put the same topic in two slots in the same week.
 - **Hook (owner, 2026-12-02):** the first second asks the viewer a question and shows the answer's key image straight away. Example: "인슐린이 없으면 내 몸은 며칠 버틸까?" over the key scene. The title and cover use the same question. Shorts whose viewers swiped away in the first seconds (22–40% kept watching) got no reach in Nov 2026.
-- **Length test:** keep 60–70 s, except one short a week at 35–45 s during the 4-week test (12/14 to 1/10). Mark it in `schedule.md`.
+- **Length:** every short is 60–70 s (owner, 2026-12-08: the 35–45 s test is dropped).
 - Keep a `content-out/<date>/PROGRESS.md` checklist and update it after every step, so the work can resume after a usage limit (a session cron re-reads it).
 
 ## 0.5 Last week's results (do this first)
@@ -103,7 +104,7 @@ Write `content-out/<date>/report.md` and put it at the top of `review.html`:
 
 ## 3.5 Term posts (card news and series A/B shorts, 4 a week from the 12/14-week batch)
 
-From the 12/14-week batch, Instagram-only term posts (not on LinkedIn or YouTube) go with C1, C2, series A (Wed) and series B (Thu): 4 a week. Each goes 30 minutes after its KO post. Cartoon, S1, S2 and S3 shorts get no term post. Up to 12/13 every set had one, between the KO and EN posts.
+From the 12/14-week batch, Instagram-only term posts (not on LinkedIn or YouTube) go with C1, C2 and any series A or B short that week. Each goes 30 minutes after its KO post. Cartoon, S1, S2 and S3 shorts get no term post. Up to 12/13 every set had one, between the KO and EN posts.
 - Pick a term the episode or short explains or depends on. It must not already be in `BIO.ON/cardnews/posting-log.md`.
 - Number term posts in posting order. Continue from the highest number in the posting log, and check numbers the cartoon shorts have already taken.
 - Use the existing clean term design. Write `BIO.ON/cardnews/episodes/_content-term-<slug>-clean.js` with the Write tool (copy the newest one), then run `node _gen-term-clean.js ./_content-term-<slug>-clean.js` from `cardnews/episodes`.
@@ -112,10 +113,10 @@ From the 12/14-week batch, Instagram-only term posts (not on LinkedIn or YouTube
 - Write the caption to `<folder>/terms/caption.txt`: a KO and EN hook, a KO paragraph, an EN paragraph, the save line in both languages, sources and 5–6 hashtags.
 - Add a row to `posting-log.md` for each trio (status `drafted`). List the term posts on the review page and in `schedule.md` as T<no>.
 
-## 4. Short videos (7 a week from the 12/14-week batch; KO for Instagram and YouTube, EN for LinkedIn)
+## 4. Short videos (3 a week, Mon·Wed·Fri; KO for Instagram and YouTube, EN for LinkedIn)
 
 - **Format: the BIO:ON cartoon 3D short.** Follow `C:/Users/yaehy/dev/bioon-shorts/PLAYBOOK.md` (quality bar Elixir v11, newest short folder as the template). Don't make HTML-slide videos (the owner rejected them on 2026-11-23).
-- **Length: 60–70 seconds including the CTA, never shorter or longer** (except the one 35–45 s test short a week in step 0). Hit it by editing the script, not by speeding up the voice. The narration must stay easy to follow (KO M1 1.25, EN M1 1.1; `voice_from_script.py` may add at most 7%).
+- **Length: 60–70 seconds including the CTA, never shorter or longer**. Hit it by editing the script, not by speeding up the voice. The narration must stay easy to follow (KO M1 1.25, EN M1 1.1; `voice_from_script.py` may add at most 7%).
 - 9:16, 1080×1920, mp4 (H.264 + AAC).
 - Order of work (run straight through; the owner reviews the finished week, not each script):
   1. Write `BIO.ON/reels/cartoon/<topic>/SCRIPT.md` per short: facts table with sources, ~15 KO lines, the same lines in EN, visual notes, career line last. Every number must match the newsletter.

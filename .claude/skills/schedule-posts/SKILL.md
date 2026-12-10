@@ -29,12 +29,13 @@ Reply in Korean. This skill controls the owner's browser and posts content publi
    - **Term posts (T rows):** upload the four `terms/verify` PNGs in the order body1 → body2 → body3 → cta, with `terms/caption.txt`. If C1, C2, series A or series B has no term post, stop and tell the owner.
    - If instagram.com asks for a login, use Business Suite (Create post / Create reel). It works without the instagram.com session. Steps that worked on 2026-12-02:
      - Patch `HTMLInputElement.prototype.click` to catch the file input the Add button creates.
-     - For videos over 10 MB, put the chunks together **before** clicking Add Video, then set the File on the caught input in the same script. The input stops listening if you wait.
+     - For videos over 10 MB, put the chunks together **before** clicking Add Video, then set the File on the caught input in the same script. The input stops listening if you wait. (2026-12-09: the video only attached once an `input` event was dispatched, about 300 ms after the caught click; `change` alone did nothing. For the cover image, append the caught input to the page instead and use the file-upload tool on it.)
+     - LinkedIn schedule dialog: typing into the date field doesn't take; set it with `execCommand('insertText')` on `#share-post__scheduled-date`, then click the time in the list.
      - For reels, choose **Schedule** in Share (the default is Share now).
      - Business Suite has no AI-label switch for reels.
    - Afterwards, check that every item is in Business Suite's scheduled list. That list doesn't show posts scheduled on instagram.com itself; check those on instagram.com/scheduled_content/ while signed in as bio.on_insight.
 3. **YouTube Shorts → YouTube Studio** (studio.youtube.com, the BIO:ON Insight channel)
-   - **From the 12/14-week batch, Korean Shorts only**, one a day at 19:00 KST (10:00 UK; the scheduler shows GMT+0000).
+   - **From the 12/14-week batch, Korean Shorts only**, Monday, Wednesday and Friday at 19:00 KST (owner, 2026-12-08) (10:00 UK; the scheduler shows GMT+0000).
    - Upload the video and enter the title and description. Select **Not made for kids** and set altered content to **No**, then in Visibility choose **Schedule** and set the date and time.
    - After clicking 예약, a "콘텐츠를 아직 검토 중입니다" notice may appear: press 확인, then wait for "동영상 예약됨".
    - Don't leave the page while the upload runs; a "Leave site?" prompt means it hasn't finished.

@@ -1,5 +1,85 @@
 [
   {
+    "slug": "2026-12-17-cart-vs-bispecific",
+    "date": "2026-12-17",
+    "title": "내 세포를 고칠까, 약으로 끌어올까? BIO:ON VS ① CAR-T vs 이중항체",
+    "summary": "CAR-T는 환자 한 명마다 그 사람의 T세포로 만들고, 이중항체는 미리 만든 약으로 T세포와 암세포를 붙여요. 2017년 킴리아, 2022년 텍베일리가 미국에서 처음 승인됐어요.",
+    "tags": [
+      "CAR-T",
+      "이중항체",
+      "BIO:ON VS"
+    ],
+    "cards": [
+      {
+        "src": "/cardnews/2026-12-17-cart-vs-bispecific/01.webp",
+        "alt": "내 세포를 고칠까,\n약으로 끌어올까?\nCAR-T vs 이중항체, 암을 잡는 두 가지 면역치료\nBIO:ON VS ① · 두 기술을 나란히"
+      },
+      {
+        "src": "/cardnews/2026-12-17-cart-vs-bispecific/02.webp",
+        "alt": "둘 다\nT세포를 쓴다\nBIO:ON VS · 2026.12.17\n둘 다 우리 몸의 T세포가 암세포를 공격하게 만드는 치료예요.\nCAR-T\n환자 T세포를 뽑아 암을 찾는 장치를 달고 다시 넣어요\n이중항체\n한 팔은 T세포, 한 팔은 암세포를 잡아 둘을 붙여요\n공통\n면역이 한꺼번에 과하게 반응하는 부작용을 조심해요"
+      },
+      {
+        "src": "/cardnews/2026-12-17-cart-vs-bispecific/03.webp",
+        "alt": "맞춤 세포 vs\n미리 만든 약\nCAR-T · 킴리아 (노바티스)\n환자 맞춤 세포치료\n2017년 8월 미국 첫 CAR-T로 FDA 승인. 환자 한 명마다 그 사람의 T세포로 따로 만들어요.\n이중항체 · 텍베일리 (J&J)\n미리 만들어 둔 약\n2022년 10월 다발골수종에 첫 BCMA×CD3 이중항체로 FDA 가속 승인. 세포를 뽑고 기다릴 필요가 없어요."
+      },
+      {
+        "src": "/cardnews/2026-12-17-cart-vs-bispecific/04.webp",
+        "alt": "CAR-T는\n한 사람용\n1명\nCAR-T는 환자 한 명마다 그 사람의 세포로 따로 만드는 약이에요\n킴리아 승인\n2017.8\n텍베일리 승인\n2022.10\n텍베일리 대상\n치료 4번 이상 →\n1번 이상 (2026)\n출처: 노바티스 보도자료 (2017.8.30) · 미국 FDA (2022.10.25 · 2026.3.5)"
+      },
+      {
+        "src": "/cardnews/2026-12-17-cart-vs-bispecific/05.webp",
+        "alt": "그래서\n우리에겐?\n환자\n고르는 기준이 달라요\n미국 국립암연구소: 임상 반응률은 CAR-T가 조금 높았고, 이중항체는 CAR-T가 어려운 고령 환자에게도\n업계\n한국도 이중항체 기술을 수출해요\n뇌로 약을 옮기는 에이비엘바이오 그랩바디-B, GSK와 최대 21억 파운드 (2025)\n커리어\n세포를 만드는 일, 근거를 전하는 일\nCAR-T는 세포치료 생산(GMP), 둘 다 메디컬 어페어스"
+      },
+      {
+        "src": "/cardnews/2026-12-17-cart-vs-bispecific/06.webp",
+        "alt": "면역치료 뉴스,\n네 가지만 보세요\n포인트 01\n표적\nCD19, BCMA처럼 어떤 암세포 표지를 노리나\n포인트 02\n만드는 방식\n환자 맞춤(CAR-T)인가, 미리 만든 약인가\n포인트 03\n부작용 경고\n과잉 면역 반응(CRS)·신경 독성 경고가 있나\n포인트 04\n누가 받나\n몇 번째 치료부터 쓰는 약인가"
+      },
+      {
+        "src": "/cardnews/2026-12-17-cart-vs-bispecific/07.webp",
+        "alt": "이런 카드뉴스,\n매주 받아보고 싶다면?\nbio.on_insight\nBIO:ON Insight | 바이오온 인사이트\n팔로우"
+      }
+    ],
+    "en": {
+      "title": "Fix your own cells, or pull them in with a drug? BIO:ON VS #1: CAR-T vs bispecifics",
+      "summary": "CAR-T is made for one patient from their own T cells; a bispecific is made in advance and brings a T cell and a cancer cell together. Kymriah (2017) and Tecvayli (2022) were the first US approvals.",
+      "tags": [
+        "CAR-T",
+        "Bispecific antibodies",
+        "BIO:ON VS"
+      ],
+      "cards": [
+        {
+          "src": "/cardnews/2026-12-17-cart-vs-bispecific/en-01.webp",
+          "alt": "Re-engineer your cells,\nor use a drug?\nCAR-T vs bispecific antibodies: two ways to turn the immune system on cancer\nBIO:ON VS #1 · two technologies side by side"
+        },
+        {
+          "src": "/cardnews/2026-12-17-cart-vs-bispecific/en-02.webp",
+          "alt": "Both use\nT cells\nBIO:ON VS · Dec 17, 2026\nBoth get the body's own T cells to attack cancer cells.\nCAR-T\nTakes the patient's T cells and adds a cancer-finding receptor\nBispecific\nOne arm grabs a T cell, the other a cancer cell, bringing them together\nBoth\nCarry a risk of the immune system overreacting"
+        },
+        {
+          "src": "/cardnews/2026-12-17-cart-vs-bispecific/en-03.webp",
+          "alt": "Made-to-order vs\noff the shelf\nCAR-T · Kymriah (Novartis)\nPersonalised cell therapy\nThe first CAR-T approved by the FDA, in August 2017. Each dose is made from that patient's own T cells.\nBispecific · Tecvayli (J&J)\nMade in advance\nAccelerated FDA approval in October 2022, the first BCMA×CD3 bispecific of its kind, for multiple myeloma. No waiting for cells."
+        },
+        {
+          "src": "/cardnews/2026-12-17-cart-vs-bispecific/en-04.webp",
+          "alt": "CAR-T is made\nfor one person\nEach CAR-T treatment is made for one patient, from their own cells\nKYMRIAH APPROVED\nAug 2017\nTECVAYLI APPROVED\nOct 2022\nTECVAYLI FOR\n4+ prior lines →\n1+ (2026)\nSources: Novartis release (30 Aug 2017) · US FDA (25 Oct 2022 · 5 Mar 2026)"
+        },
+        {
+          "src": "/cardnews/2026-12-17-cart-vs-bispecific/en-05.webp",
+          "alt": "Why it\nmatters\nPatients\nDifferent reasons to choose\nUS NCI: response rates somewhat higher with CAR-T in trials; bispecifics suit older patients who can't have CAR-T\nIndustry\nKorea exports bispecific tech\nABL Bio's Grabody-B, a brain-delivery bispecific: up to GBP 2.1B from GSK (2025)\nCareers\nMaking cells, explaining evidence\nCAR-T needs cell-therapy manufacturing (GMP); both need medical affairs"
+        },
+        {
+          "src": "/cardnews/2026-12-17-cart-vs-bispecific/en-06.webp",
+          "alt": "Immunotherapy news:\nfour checks\nCHECK 01\nTarget\nWhich cancer marker: CD19, BCMA?\nCHECK 02\nHow it's made\nMade per patient (CAR-T) or off the shelf?\nCHECK 03\nWarnings\nImmune overreaction (CRS) or nerve-toxicity warnings?\nCHECK 04\nWho gets it\nAt which line of treatment is it used?"
+        },
+        {
+          "src": "/cardnews/2026-12-17-cart-vs-bispecific/en-07.webp",
+          "alt": "Want news cards like these\nevery week?\nbio.on_insight\nBIO:ON Insight | Biotech news, made simple\nFollow"
+        }
+      ]
+    }
+  },
+  {
     "slug": "2026-12-10-adc-dictionary",
     "date": "2026-12-10",
     "title": "항체에 항암제를 붙이면? 모달리티 사전 ① ADC",

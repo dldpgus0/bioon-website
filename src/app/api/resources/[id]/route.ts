@@ -15,7 +15,7 @@ export async function GET(request: Request, ctx: RouteContext<"/api/resources/[i
     return new Response(new Uint8Array(file.body), {
       headers: {
         "Content-Type": file.type,
-        "Content-Disposition": `attachment; filename="${file.name}"`,
+        "Content-Disposition": `${file.inline ? "inline" : "attachment"}; filename="${file.name}"`,
         "Cache-Control": "private, no-store",
         "X-Robots-Tag": "noindex",
       },

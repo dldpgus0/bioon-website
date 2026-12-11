@@ -246,11 +246,13 @@
       "html": "Web page · save as PDF",
       "xlsx": "Excel (.xlsx)",
       "docx": "Word (.docx) + checklist",
-      "online": "Online practice · no sign-up"
+      "online": "Online practice · no sign-up",
+      "pdf": "PDF · 8 pages"
     },
     "downloadFile": "Download Excel file",
     "cancel": "Cancel",
-    "practice": "Start practising"
+    "practice": "Start practising",
+    "downloadPdf": "Open PDF"
   },
   "subscribe": {
     "title": "Subscribe to BIO:ON Insight",

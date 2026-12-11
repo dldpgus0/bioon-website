@@ -23,6 +23,7 @@ export const downloadIds = [
   "glossary",
   "ai-answer-checklist",
   "literature-table",
+  "deal-casebook",
 ] as const;
 export type DownloadId = (typeof downloadIds)[number];
 export const isDownloadId = (id: string): id is DownloadId => (downloadIds as readonly string[]).includes(id);
@@ -30,7 +31,14 @@ export const isDownloadId = (id: string): id is DownloadId => (downloadIds as re
 // Office files built by scripts/build-downloads.py. Served as attachments; everything else is HTML.
 // Next.js traces src/content/downloads into the route bundle (see next.config.ts).
 const DOWNLOAD_DIR = path.join(process.cwd(), "src", "content", "downloads");
-const files: Partial<Record<DownloadId, { file: string; type: string; name: string }>> = {
+const files: Partial<Record<DownloadId, { file: string; type: string; name: string; inline?: boolean }>> = {
+  // Korean-only PDF, made in content-out/products/casebook (HTML -> Chrome print). Opens in the browser's viewer.
+  "deal-casebook": {
+    file: "deal-casebook-mini.ko.pdf",
+    type: "application/pdf",
+    name: "BIOON_K-Bio_Deal_Casebook_Mini.pdf",
+    inline: true,
+  },
   "pipeline-tracker": {
     file: "pipeline-deal-tracker.xlsx",
     type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
@@ -51,7 +59,7 @@ const files: Partial<Record<DownloadId, { file: string; type: string; name: stri
 /** The file to send for an Office-format download, or null for an HTML document. */
 export function downloadFile(id: DownloadId) {
   const f = files[id];
-  return f ? { body: fs.readFileSync(path.join(DOWNLOAD_DIR, f.file)), type: f.type, name: f.name } : null;
+  return f ? { body: fs.readFileSync(path.join(DOWNLOAD_DIR, f.file)), type: f.type, name: f.name, inline: !!f.inline } : null;
 }
 
 const readMarkdown = (name: string, lang: Locale) =>

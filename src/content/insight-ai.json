@@ -1742,5 +1742,91 @@
       "식약처",
       "MFDS"
     ]
+  },
+  "2026-12-15": {
+    "topics": [
+      "bd",
+      "oncology",
+      "modality"
+    ],
+    "roles": [
+      "bd",
+      "clinical",
+      "medical",
+      "ra"
+    ],
+    "summary": {
+      "ko": [
+        "할로자임이 애브비에 피하주사 기술 ENHANZE를 면역질환 여러 표적에 라이선스했지만 선급금·마일스톤·로열티 금액과 표적·약 이름을 하나도 공개하지 않았어요. 선급금이 공개된 알테오젠 ALT-B4 딜 4건의 선급금 비율은 3.3~7.0%예요.",
+        "켈룬바이오텍의 TROP2 ADC sac-TMT가 SABCS에서 삼중음성유방암 첫 치료 3상(중국 환자 537명) 결과를 냈어요. 무진행생존 중앙값 12.1개월 vs 6.0개월, 위험비 0.41이고 전체생존은 아직 확정 전이에요.",
+        "화이자의 이중항체 엘라나타맙이 ASH 2026 최신 연구 초록에서 골수종 3상(26개국 523명) 무진행생존 위험비 0.41을 냈어요. CRS는 69.8%(3등급 0.8%), 3~4등급 감염은 26.7% vs 18.1%였고, 발표는 12월 15일이에요."
+      ],
+      "en": [
+        "Halozyme licensed its ENHANZE subcutaneous technology to AbbVie for multiple immunology targets but disclosed no upfront, milestone or royalty figures, nor the targets or drugs. Four ALT-B4 deals with a disclosed upfront show upfront ratios of 3.3–7.0%.",
+        "Kelun-Biotech's TROP2 ADC sac-TMT reported a first-line triple-negative breast cancer phase 3 at SABCS (537 patients in China): median PFS 12.1 vs 6.0 months, HR 0.41, with overall survival not yet mature.",
+        "Pfizer's bispecific elranatamab posted a myeloma phase 3 (523 patients, 26 countries) with a PFS hazard ratio of 0.41 in an ASH 2026 late-breaking abstract. CRS occurred in 69.8% (0.8% grade 3) and grade 3–4 infections in 26.7% vs 18.1%; it is presented on 15 December."
+      ]
+    },
+    "questions": {
+      "ko": [
+        "위험비가 같으면 두 약의 효과도 같다고 볼 수 있나요?",
+        "계약 금액을 공개하지 않은 딜에서는 무엇을 읽을 수 있나요?",
+        "중국 환자만 참여한 3상 결과는 다른 나라 허가에 어떻게 쓰이나요?"
+      ],
+      "en": [
+        "If two drugs have the same hazard ratio, are they equally effective?",
+        "What can you read from a deal that discloses no figures?",
+        "How can a phase 3 run only in China be used for approvals elsewhere?"
+      ]
+    },
+    "keywords": [
+      "할로자임",
+      "Halozyme",
+      "애브비",
+      "AbbVie",
+      "ENHANZE",
+      "rHuPH20",
+      "히알루로니다제",
+      "hyaluronidase",
+      "피하주사",
+      "subcutaneous",
+      "알테오젠",
+      "Alteogen",
+      "ALT-B4",
+      "선급금 비율",
+      "upfront ratio",
+      "켈룬바이오텍",
+      "Kelun-Biotech",
+      "사시투주맙 티루모테칸",
+      "sacituzumab tirumotecan",
+      "sac-TMT",
+      "TROP2",
+      "ADC",
+      "삼중음성유방암",
+      "TNBC",
+      "OptiTROP-Breast03",
+      "SABCS",
+      "MSD",
+      "다트로웨이",
+      "Datroway",
+      "트로델비",
+      "Trodelvy",
+      "화이자",
+      "Pfizer",
+      "엘라나타맙",
+      "elranatamab",
+      "엘렉스피오",
+      "Elrexfio",
+      "이중항체",
+      "bispecific",
+      "BCMA",
+      "다발골수종",
+      "multiple myeloma",
+      "MagnetisMM-32",
+      "ASH",
+      "CRS",
+      "위험비",
+      "hazard ratio"
+    ]
   }
 }

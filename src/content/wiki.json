@@ -626,6 +626,31 @@
       "type": "drug",
       "ko": "벨렉스브루",
       "en": "Velexbru"
+    },
+    "halozyme": {
+      "type": "company",
+      "ko": "할로자임",
+      "en": "Halozyme"
+    },
+    "alteogen": {
+      "type": "company",
+      "ko": "알테오젠",
+      "en": "Alteogen"
+    },
+    "kelun": {
+      "type": "company",
+      "ko": "켈룬바이오텍",
+      "en": "Kelun-Biotech"
+    },
+    "sac-tmt": {
+      "type": "drug",
+      "ko": "사시투주맙 티루모테칸(sac-TMT)",
+      "en": "sacituzumab tirumotecan (sac-TMT)"
+    },
+    "elrexfio": {
+      "type": "drug",
+      "ko": "엘렉스피오(엘라나타맙)",
+      "en": "Elrexfio (elranatamab)"
     }
   },
   "stories": {
@@ -1424,6 +1449,37 @@
           "ono",
           "velexbru",
           "fda"
+        ]
+      }
+    ],
+    "2026-12-15": [
+      {
+        "cat": "pipeline",
+        "ko": "할로자임, 애브비에 피하주사 기술 ENHANZE 라이선스… 금액·표적 모두 비공개",
+        "en": "Halozyme licenses ENHANZE to AbbVie for immunology, with no figures or targets disclosed",
+        "entities": [
+          "halozyme",
+          "abbvie",
+          "alteogen"
+        ]
+      },
+      {
+        "cat": "clinical",
+        "ko": "켈룬 sac-TMT, 삼중음성유방암 첫 치료 3상 PFS 12.1 vs 6.0개월… 위험비 0.41",
+        "en": "Kelun's sac-TMT doubles median PFS to 12.1 months in first-line TNBC phase 3, HR 0.41",
+        "entities": [
+          "kelun",
+          "sac-tmt",
+          "merck"
+        ]
+      },
+      {
+        "cat": "clinical",
+        "ko": "화이자 엘라나타맙, ASH 골수종 3상 위험비 0.41… CRS 69.8%",
+        "en": "Pfizer's elranatamab posts HR 0.41 in myeloma phase 3 at ASH, with CRS in 69.8%",
+        "entities": [
+          "pfizer",
+          "elrexfio"
         ]
       }
     ]

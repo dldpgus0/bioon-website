@@ -858,5 +858,35 @@
       "오노 벨렉스브루"
     ],
     "sourceFile": "BIO.ON Insight KO #28.html"
+  },
+  {
+    "lang": "en",
+    "originalNumber": 29,
+    "number": 29,
+    "date": "2026-12-15",
+    "slug": "2026-12-15",
+    "title": "Same 0.41, same weight?",
+    "summary": "A breast cancer ADC and a myeloma bispecific both posted a hazard ratio of 0.41 in phase 3, and Halozyme × AbbVie disclosed no deal terms at all. What to read when the numbers match, or are missing",
+    "tags": [
+      "Halozyme × AbbVie",
+      "sac-TMT",
+      "elranatamab"
+    ],
+    "sourceFile": "BIO.ON Insight EN #29.html"
+  },
+  {
+    "lang": "ko",
+    "originalNumber": 29,
+    "number": 29,
+    "date": "2026-12-15",
+    "slug": "2026-12-15",
+    "title": "같은 0.41, 같은 무게일까?",
+    "summary": "유방암 ADC와 골수종 이중항체가 3상에서 같은 위험비 0.41을 냈고, 할로자임×애브비는 계약 금액을 하나도 공개하지 않았어요. 숫자가 같을 때와 없을 때, 무엇을 읽을까요",
+    "tags": [
+      "할로자임×애브비",
+      "sac-TMT",
+      "엘라나타맙"
+    ],
+    "sourceFile": "BIO.ON Insight KO #29.html"
   }
 ]

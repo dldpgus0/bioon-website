@@ -80,6 +80,87 @@
     }
   },
   {
+    "slug": "2026-12-14-sac-tmt-tnbc",
+    "date": "2026-12-14",
+    "title": "암이 다시 자라기까지 6개월 → 12.1개월: 중국 ADC 신약 sac-TMT",
+    "summary": "면역항암제 대상이 아닌 전이성 삼중음성유방암 환자 537명에서 sac-TMT는 암이 다시 자라기까지의 중앙값 12.1개월로 항암화학요법(6.0개월)을 앞섰어요. 전체 생존은 아직 확정 전이에요.",
+    "tags": [
+      "ADC",
+      "삼중음성유방암",
+      "sac-TMT"
+    ],
+    "cards": [
+      {
+        "src": "/cardnews/2026-12-14-sac-tmt-tnbc/01.webp",
+        "alt": "암이 다시 자라기까지\n6개월 → 12.1개월\n중국 ADC 신약 sac-TMT, 삼중음성유방암 첫 치료 3상 결과\nBIO:ON 뉴스 · SABCS 2026"
+      },
+      {
+        "src": "/cardnews/2026-12-14-sac-tmt-tnbc/02.webp",
+        "alt": "첫 치료에 쓴\nADC 신약\nBIO:ON 뉴스 · 2026.12.9 학회 발표\n중국 켈룬바이오텍의 ADC sac-TMT가 전이성 삼중음성유방암 첫 치료에서 항암화학요법을 앞섰어요.\n대상\n면역항암제 대상이 아닌 537명 (모두 중국)\n비교\n의사가 고른 항암화학요법과 1:1로\n결과\n암이 다시 자라기까지 12.1개월 vs 6.0개월"
+      },
+      {
+        "src": "/cardnews/2026-12-14-sac-tmt-tnbc/03.webp",
+        "alt": "같은 출발선,\n두 배 긴 시간\nsac-TMT · 267명\n2주마다 맞는 ADC\n12.1개월\n암이 다시 자라거나 사망하기까지 걸린 시간의 중앙값이에요. 종양이 눈에 띄게 줄어든 환자는 68.9%.\n항암화학요법 · 270명\n파클리탁셀 등 5가지 중\n6.0개월\n같은 기준으로 잰 중앙값이에요. 종양이 눈에 띄게 줄어든 환자는 51.9%."
+      },
+      {
+        "src": "/cardnews/2026-12-14-sac-tmt-tnbc/04.webp",
+        "alt": "진행 위험\n59% 낮게\nsac-TMT\n12.1개월\n항암화학요법\n6.0개월\n59%\n항암화학요법보다 암이 다시 자라거나\n사망할 위험이 59% 낮았어요 (위험비 0.41)\n반응률\n68.9% vs\n51.9%\n3등급 이상 부작용\n53.6% vs\n56.3%\n전체 생존\n아직\n확정 전\n출처: AACR·ASCO Post (2026.12.9) · 켈룬바이오텍 발표 · NEJM 동시 게재"
+      },
+      {
+        "src": "/cardnews/2026-12-14-sac-tmt-tnbc/05.webp",
+        "alt": "그래서\n우리에겐?\n환자\n면역항암제가 안 맞는 환자의 선택지\nPD-L1이 낮아 면역항암제 대상이 아닌 환자를 위한 시험이에요\n업계\n같은 자리에 TROP2 ADC 세 개\n미국은 2026년 다트로웨이(5월)·트로델비(6월)를 먼저 승인했어요\n커리어\n'어디서 한 시험인가'를 읽는 일\n중국 환자만 참여해, 해외 허가엔 MSD의 글로벌 3상이 따로 필요해요"
+      },
+      {
+        "src": "/cardnews/2026-12-14-sac-tmt-tnbc/06.webp",
+        "alt": "이 결과,\n이렇게 읽어요\n포인트 01\n전체 생존\n아직 확정 전이에요.\n더 오래 사는지는 더 봐야 해요\n포인트 02\n중국 데이터\n환자가 모두 중국에서 참여했어요\n포인트 03\n해외 권리\n중화권 밖 권리는\n2022년부터 MSD 몫이에요\n포인트 04\n직접 비교 금지\n시험이 다르면\n숫자를 바로 견줄 수 없어요"
+      },
+      {
+        "src": "/cardnews/2026-12-14-sac-tmt-tnbc/07.webp",
+        "alt": "이런 카드뉴스,\n매주 받아보고 싶다면?\nbio.on_insight\nBIO:ON Insight | 바이오온 인사이트\n팔로우"
+      }
+    ],
+    "issue": "2026-12-15",
+    "en": {
+      "title": "Time before cancer grows: 6 → 12.1 months with China's ADC sac-TMT",
+      "summary": "In 537 patients with metastatic triple-negative breast cancer not suited to immunotherapy, sac-TMT's median progression-free survival was 12.1 months vs 6.0 with chemotherapy. Overall survival isn't mature yet.",
+      "tags": [
+        "ADC",
+        "Triple-negative breast cancer",
+        "sac-TMT"
+      ],
+      "cards": [
+        {
+          "src": "/cardnews/2026-12-14-sac-tmt-tnbc/en-01.webp",
+          "alt": "Time before cancer grows\n6 → 12.1 months\nChina's ADC sac-TMT in first-line triple-negative breast cancer: phase 3 results\nBIO:ON NEWS · SABCS 2026"
+        },
+        {
+          "src": "/cardnews/2026-12-14-sac-tmt-tnbc/en-02.webp",
+          "alt": "An ADC as the\nfirst treatment\nBIO:ON NEWS · presented Dec 9, 2026\nKelun-Biotech's ADC sac-TMT beat chemotherapy as the first treatment for metastatic triple-negative breast cancer.\nWho\n537 patients not suited to immunotherapy, all in China\nVersus\nChemotherapy chosen by their doctor, 1:1\nResult\nTime before the cancer grew: 12.1 vs 6.0 months"
+        },
+        {
+          "src": "/cardnews/2026-12-14-sac-tmt-tnbc/en-03.webp",
+          "alt": "Same start,\ntwice as long\nsac-TMT · 267 patients\nAn ADC every two weeks\n12.1 mo\nMedian time until the cancer grew or the patient died. Tumours shrank clearly in 68.9%.\nChemotherapy · 270 patients\nOne of five chemos\n6.0 mo\nThe same measure in the chemotherapy arm. Tumours shrank clearly in 51.9%."
+        },
+        {
+          "src": "/cardnews/2026-12-14-sac-tmt-tnbc/en-04.webp",
+          "alt": "Risk of progression\n59% lower\nsac-TMT\n12.1 months\nChemotherapy\n6.0 months\n59%\nA 59% lower risk of the cancer growing or death\nthan with chemotherapy (hazard ratio 0.41)\nRESPONSE RATE\n68.9% vs\n51.9%\nGRADE 3+ SIDE EFFECTS\n53.6% vs\n56.3%\nOVERALL SURVIVAL\nNot yet\nmature\nSources: AACR and ASCO Post (9 Dec 2026) · Kelun-Biotech release · NEJM"
+        },
+        {
+          "src": "/cardnews/2026-12-14-sac-tmt-tnbc/en-05.webp",
+          "alt": "Why it\nmatters\nPatients\nWhen immunotherapy doesn't fit\nThe trial was for patients with low PD-L1, who aren't candidates for immunotherapy\nIndustry\nThree TROP2 ADCs, one slot\nThe US approved Datroway (May) and Trodelvy (June) for this setting in 2026\nCareers\nReading where a trial was run\nAll patients were in China; approval elsewhere needs MSD's global phase 3"
+        },
+        {
+          "src": "/cardnews/2026-12-14-sac-tmt-tnbc/en-06.webp",
+          "alt": "Reading this result:\nfour checks\nCHECK 01\nOverall survival\nNot mature yet; longer life is still to be shown\nCHECK 02\nChina-only data\nEvery patient was enrolled in China\nCHECK 03\nRights abroad\nMSD holds rights outside Greater China (2022)\nCHECK 04\nNo cross-trial maths\nDon't compare numbers across different trials"
+        },
+        {
+          "src": "/cardnews/2026-12-14-sac-tmt-tnbc/en-07.webp",
+          "alt": "Want news cards like these\nevery week?\nbio.on_insight\nBIO:ON Insight | Biotech news, made simple\nFollow"
+        }
+      ]
+    }
+  },
+  {
     "slug": "2026-12-10-adc-dictionary",
     "date": "2026-12-10",
     "title": "항체에 항암제를 붙이면? 모달리티 사전 ① ADC",

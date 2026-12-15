@@ -888,5 +888,35 @@
       "엘라나타맙"
     ],
     "sourceFile": "BIO.ON Insight KO #29.html"
+  },
+  {
+    "lang": "en",
+    "originalNumber": 30,
+    "number": 30,
+    "date": "2026-12-22",
+    "slug": "2026-12-22",
+    "title": "Good data alone doesn't make a drug",
+    "summary": "An obesity pill added a diabetes approval, a phase 2a pill fetched $1.8 billion, and a drug that cleared on efficacy and safety stalled over a factory. What sets a drug's value besides the data",
+    "tags": [
+      "Foundayo",
+      "BMS × Halia",
+      "Vanda CRL"
+    ],
+    "sourceFile": "BIO.ON Insight EN #30.html"
+  },
+  {
+    "lang": "ko",
+    "originalNumber": 30,
+    "number": 30,
+    "date": "2026-12-22",
+    "slug": "2026-12-22",
+    "title": "좋은 데이터만으로는 약이 되지 않아요",
+    "summary": "먹는 비만약이 당뇨 허가를 더했고, 2a상 알약 하나에 18억 달러가 붙었고, 효과는 통과한 신약이 공장 때문에 멈췄어요. 데이터 말고 약의 값을 정하는 것들",
+    "tags": [
+      "파운데이요",
+      "BMS×할리아",
+      "반다 CRL"
+    ],
+    "sourceFile": "BIO.ON Insight KO #30.html"
   }
 ]

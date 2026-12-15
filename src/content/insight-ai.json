@@ -1828,5 +1828,105 @@
       "위험비",
       "hazard ratio"
     ]
+  },
+  "2026-12-22": {
+    "topics": [
+      "regulatory",
+      "obesity",
+      "bd",
+      "cmc"
+    ],
+    "roles": [
+      "ra",
+      "access",
+      "medical",
+      "bd",
+      "cmc"
+    ],
+    "summary": {
+      "ko": [
+        "FDA가 12월 11일 릴리의 하루 한 번 먹는 GLP-1 알약 파운데이요를 제2형 당뇨병에 허가했어요(2026년 4월 체중 관리에 이은 두 번째 적응증). 리벨서스와 직접 비교한 ACHIEVE-3에서 52주 당화혈색소가 1.7~1.9%p 내려갔어요(리벨서스 1.2~1.5%p).",
+        "BMS가 2a상 단계의 먹는 NLRP3 억제제 오피르노플라스트(저위험 골수이형성증후군 빈혈)를 가진 할리아 테라퓨틱스를 현금 18억 달러에 인수해요. 추가 지급 금액과 종결 시점은 공개하지 않았어요.",
+        "반다의 전신 농포성 건선 항체 퀴밀자(임시돌리맙)가 FDA 보완요구서한(CRL)을 받았어요. 반다에 따르면 효과·안전성 지적은 없었고, 위탁 제조 시설 실사 결함과 바이알 밀봉(캡핑·크림핑) 공정 검증 2가지가 이유예요."
+      ],
+      "en": [
+        "On 11 December the FDA approved Lilly's once-daily oral GLP-1 Foundayo for type 2 diabetes, its second indication after the April 2026 weight-management approval. In ACHIEVE-3, head to head against Rybelsus, HbA1c fell 1.7–1.9 points at 52 weeks versus 1.2–1.5.",
+        "BMS is buying Halia Therapeutics for $1.8 billion in cash for ofirnoflast, an oral NLRP3 inhibitor in phase 2a for anaemia in lower-risk myelodysplastic syndromes. Further payments and the closing date weren't disclosed.",
+        "Vanda received an FDA Complete Response Letter for Quimilza (imsidolimab), an antibody for generalised pustular psoriasis. Vanda says the FDA cited no efficacy or safety deficiencies, only two manufacturing issues: a third-party site inspection and vial capping and crimping validation."
+      ]
+    },
+    "questions": {
+      "ko": [
+        "CRL을 받은 약은 다시 허가받기까지 얼마나 걸리나요?",
+        "2a상 약 하나에 18억 달러를 내는 인수는 기술수출과 무엇이 다른가요?",
+        "먹는 GLP-1 약끼리는 효과 말고 무엇으로 경쟁하나요?"
+      ],
+      "en": [
+        "How long does a drug take to get approved after a CRL?",
+        "How is paying $1.8 billion for a phase 2a drug different from a licensing deal?",
+        "Besides efficacy, how do oral GLP-1 drugs compete?"
+      ]
+    },
+    "keywords": [
+      "릴리",
+      "Eli Lilly",
+      "파운데이요",
+      "Foundayo",
+      "오르포글리프론",
+      "orforglipron",
+      "GLP-1",
+      "제2형 당뇨병",
+      "type 2 diabetes",
+      "ACHIEVE-3",
+      "리벨서스",
+      "Rybelsus",
+      "세마글루타이드",
+      "semaglutide",
+      "당화혈색소",
+      "HbA1c",
+      "BMS",
+      "Bristol Myers Squibb",
+      "할리아 테라퓨틱스",
+      "Halia Therapeutics",
+      "오피르노플라스트",
+      "ofirnoflast",
+      "NLRP3",
+      "인플라마솜",
+      "inflammasome",
+      "골수이형성증후군",
+      "myelodysplastic syndromes",
+      "MDS",
+      "레블로질",
+      "Reblozyl",
+      "아스트라제네카",
+      "AstraZeneca",
+      "리듬 파마슈티컬스",
+      "Rhythm Pharmaceuticals",
+      "LG화학",
+      "LB54640",
+      "비바멜라곤",
+      "bivamelagon",
+      "반다",
+      "Vanda",
+      "퀴밀자",
+      "Quimilza",
+      "임시돌리맙",
+      "imsidolimab",
+      "전신 농포성 건선",
+      "generalised pustular psoriasis",
+      "GPP",
+      "스페비고",
+      "Spevigo",
+      "보완요구서한",
+      "Complete Response Letter",
+      "CRL",
+      "위탁생산",
+      "CDMO",
+      "밸리데이션",
+      "validation",
+      "엘라나타맙",
+      "elranatamab",
+      "MagnetisMM-5"
+    ]
   }
 }

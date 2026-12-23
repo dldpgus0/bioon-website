@@ -82,8 +82,8 @@
   {
     "slug": "2026-12-24-fda-calendar",
     "date": "2026-12-24",
-    "title": "연말·연초 FDA 결정 캘린더: 12월 27일~2월 4일 신약 5개",
-    "summary": "12월 27일부터 2월 4일까지 미국 FDA가 답을 내기로 한 신약 5개를 정리했어요. PDUFA 날짜는 확정일이 아니라 FDA가 심사를 끝내기로 한 목표일이에요.",
+    "title": "연말·연초 FDA 결정 캘린더: 먼저 나온 보완요구(CRL) 1건, 2월 4일까지 남은 결정 4개",
+    "summary": "12월 27일이 목표일이던 프락시스 렐루트리진은 12월 15일에 먼저 보완요구(CRL)를 받았어요. 2월 4일까지 남은 신약 결정 4개를 정리했어요. PDUFA 날짜는 확정일이 아니라 FDA가 심사를 끝내기로 한 목표일이에요.",
     "tags": [
       "FDA",
       "PDUFA",
@@ -92,19 +92,19 @@
     "cards": [
       {
         "src": "/cardnews/2026-12-24-fda-calendar/01.webp",
-        "alt": "연말·연초\nFDA 결정 캘린더\n12월 27일부터 2월 4일까지, 미국 FDA가 답을 내기로 한 신약 5개\nBIO:ON 캘린더 · 2026.12.24"
+        "alt": "연말·연초\nFDA 결정 캘린더\n목표일보다 먼저 나온 결정 하나, 그리고 2월 4일까지 남은 결정 4개\nBIO:ON 캘린더 · 2026.12.24"
       },
       {
         "src": "/cardnews/2026-12-24-fda-calendar/02.webp",
-        "alt": "PDUFA 날짜,\n뭐길래?\nBIO:ON 캘린더 · 2026.12.15 기준\nFDA가 신약 심사를 끝내기로 정한 목표일을 PDUFA 날짜라고 해요.\n기간\n표준 심사 10개월, 우선심사 6개월\n결과\n허가, 보완요구(CRL), 또는 심사 연장\n주의\n목표일보다 먼저 허가가 나오기도 해요"
+        "alt": "PDUFA 날짜,\n뭐길래?\nBIO:ON 캘린더 · 2026.12.23 기준\nFDA가 신약 심사를 끝내기로 정한 목표일을 PDUFA 날짜라고 해요.\n기간\n표준 심사 10개월, 우선심사 6개월\n결과\n허가, 보완요구(CRL), 또는 심사 연장\n주의\n목표일보다 먼저 결정이 나오기도 해요"
       },
       {
         "src": "/cardnews/2026-12-24-fda-calendar/03.webp",
-        "alt": "올해 마지막\n결정 두 개\n12월 27일 · 프락시스\nSCN2A·SCN8A 뇌전증\n12.27\n유전자 변이로 생기는 어린이 발달성·뇌전증성 뇌병증 약 렐루트리진이에요. 프락시스는 1월 29일에도 결정이 하나 더 있어요.\n12월 30일 · 코젠트\n비진행성 전신 비만세포증\n12.30\n비만세포가 몸 곳곳에 쌓이는 희귀 질환 약 베주클라스티닙이에요. 회사는 목표일이 늦춰질 것으로 예상했어요(보도)."
+        "alt": "연말 결정 두 개,\n벌써 달라졌어요\n12월 15일 발표 · 프락시스\nSCN2A·SCN8A 뇌전증\nCRL\n렐루트리진은 목표일(12.27)보다 먼저 보완요구(CRL)를 받았어요. 2상 시험 설계가 근거로 부족하다는 이유이고, 안전성·제조 문제는 없었다고 해요(회사 발표).\n12월 30일 · 코젠트\n비진행성 전신 비만세포증\n12.30\n비만세포가 몸 곳곳에 쌓이는 희귀 질환 약 베주클라스티닙이에요. 회사는 목표일이 늦춰질 것으로 예상했어요(보도)."
       },
       {
         "src": "/cardnews/2026-12-24-fda-calendar/04.webp",
-        "alt": "6주 동안\n결정 5개\n12.27\n12.30\n1.21\n1.29\n2.4\n5개\n12월 27일부터 2월 4일까지\nFDA 결정 예정 신약이에요\n우선심사\n다인 ·\n브리지바이오\n프락시스\n두 개\n(12.27 · 1.29)\n코젠트\n연장\n예상 (보도)\n출처: 각 사 발표·SEC 공시 (2026.3~11) · 2026.12.15 기준, 날짜는 바뀔 수 있어요"
+        "alt": "6주 동안\n남은 결정 4개\n12.30\n1.21\n1.29\n2.4\n4개\n12월 30일부터 2월 4일까지\nFDA 결정 예정 신약이에요\n우선심사\n다인 ·\n브리지바이오\n프락시스\n1.29 하나\n(12.27 건은 CRL)\n코젠트\n연장\n예상 (보도)\n출처: 각 사 발표·SEC 공시·보도 (2026.3~12) · 2026.12.23 기준, 날짜는 바뀔 수 있어요"
       },
       {
         "src": "/cardnews/2026-12-24-fda-calendar/05.webp",
@@ -120,8 +120,8 @@
       }
     ],
     "en": {
-      "title": "Year-end FDA decision calendar: five new drugs, 27 Dec to 4 Feb",
-      "summary": "Five new drugs the FDA is due to rule on between 27 December and 4 February. A PDUFA date is the FDA's target for finishing a review, not a guarantee.",
+      "title": "Year-end FDA decision calendar: one early CRL, four decisions left by 4 Feb",
+      "summary": "Praxis's relutrigine, due on 27 December, got a complete response letter (CRL) early, on 15 December. Four more new-drug decisions are due by 4 February. A PDUFA date is the FDA's target for finishing a review, not a guarantee.",
       "tags": [
         "FDA",
         "PDUFA",
@@ -130,19 +130,19 @@
       "cards": [
         {
           "src": "/cardnews/2026-12-24-fda-calendar/en-01.webp",
-          "alt": "Year-end\nFDA decision calendar\nFive new drugs the FDA is due to rule on between Dec 27 and Feb 4\nBIO:ON CALENDAR · DEC 24, 2026"
+          "alt": "Year-end\nFDA decision calendar\nOne decision came early. Four more are due by Feb 4\nBIO:ON CALENDAR · DEC 24, 2026"
         },
         {
           "src": "/cardnews/2026-12-24-fda-calendar/en-02.webp",
-          "alt": "What is a\nPDUFA date?\nBIO:ON CALENDAR · as of Dec 15, 2026\nThe target date by which the FDA aims to finish reviewing a new drug is its PDUFA date.\nTiming\n10 months for a standard review, 6 for priority\nOutcome\nApproval, a CRL, or an extension\nNote\nApprovals sometimes come early"
+          "alt": "What is a\nPDUFA date?\nBIO:ON CALENDAR · as of Dec 23, 2026\nThe target date by which the FDA aims to finish reviewing a new drug is its PDUFA date.\nTiming\n10 months for a standard review, 6 for priority\nOutcome\nApproval, a CRL, or an extension\nNote\nDecisions sometimes come early"
         },
         {
           "src": "/cardnews/2026-12-24-fda-calendar/en-03.webp",
-          "alt": "The last two\ncalls of the year\nDec 27 · Praxis\nSCN2A/SCN8A epilepsy\n12.27\nRelutrigine, for developmental and epileptic encephalopathies caused by gene variants in children. Praxis has another decision on Jan 29.\nDec 30 · Cogent\nNon-advanced systemic mastocytosis\n12.30\nBezuclastinib, for a rare disease in which mast cells build up in the body. The company expects the date to slip (reported)."
+          "alt": "Two year-end calls,\nalready changed\nAnnounced Dec 15 · Praxis\nSCN2A/SCN8A epilepsy\nCRL\nRelutrigine got a complete response letter before its Dec 27 date: the FDA found the phase 2 trial design inadequate. No safety or manufacturing issues, the company says.\nDec 30 · Cogent\nNon-advanced systemic mastocytosis\n12.30\nBezuclastinib, for a rare disease in which mast cells build up in the body. The company expects the date to slip (reported)."
         },
         {
           "src": "/cardnews/2026-12-24-fda-calendar/en-04.webp",
-          "alt": "Five decisions\nin six weeks\nDec 27\nDec 30\nJan 21\nJan 29\nFeb 4\nNew drugs with an FDA decision due\nbetween Dec 27 and Feb 4\nPRIORITY REVIEW\nDyne ·\nBridgeBio\nPRAXIS\nTwo\n(Dec 27 · Jan 29)\nCOGENT\nExtension\nexpected\nSources: company releases and SEC filings (Mar–Nov 2026) · as of Dec 15, 2026; dates can change"
+          "alt": "Four decisions\nleft in six weeks\nDec 30\nJan 21\nJan 29\nFeb 4\nNew drugs with an FDA decision due\nbetween Dec 30 and Feb 4\nPRIORITY REVIEW\nDyne ·\nBridgeBio\nPRAXIS\nOne left\n(Jan 29)\nCOGENT\nExtension\nexpected\nSources: company releases, SEC filings and reports (Mar–Dec 2026) · as of Dec 23, 2026; dates can change"
         },
         {
           "src": "/cardnews/2026-12-24-fda-calendar/en-05.webp",

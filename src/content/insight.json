@@ -918,5 +918,35 @@
       "반다 CRL"
     ],
     "sourceFile": "BIO.ON Insight KO #30.html"
+  },
+  {
+    "lang": "en",
+    "originalNumber": 31,
+    "number": 31,
+    "date": "2026-12-29",
+    "slug": "2026-12-29",
+    "title": "What's settled, and what's still conditional",
+    "summary": "A CAR-T won approval with a confirmatory trial still to come, and a $2.2 billion deal pays $150 million up front. What's settled this week, and what still has conditions attached",
+    "tags": [
+      "Zenddmya",
+      "AbbVie × Raynovent",
+      "ABL Bio"
+    ],
+    "sourceFile": "BIO.ON Insight EN #31.html"
+  },
+  {
+    "lang": "ko",
+    "originalNumber": 31,
+    "number": 31,
+    "date": "2026-12-29",
+    "slug": "2026-12-29",
+    "title": "받은 것과 아직 남은 조건",
+    "summary": "CAR-T 신약은 허가를 받았지만 확인 시험이 남았고, 22억 달러 계약에서 먼저 받는 돈은 1억 5,000만 달러예요. 받은 것과 아직 남은 조건을 나눠 봤어요",
+    "tags": [
+      "젠드미야",
+      "애브비×레이노벤트",
+      "에이비엘바이오"
+    ],
+    "sourceFile": "BIO.ON Insight KO #31.html"
   }
 ]

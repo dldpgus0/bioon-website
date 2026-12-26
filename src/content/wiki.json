@@ -666,6 +666,36 @@
       "type": "drug",
       "ko": "퀴밀자(임시돌리맙)",
       "en": "Quimilza (imsidolimab)"
+    },
+    "zenddmya": {
+      "type": "drug",
+      "ko": "젠드미야",
+      "en": "Zenddmya"
+    },
+    "raynovent": {
+      "type": "company",
+      "ko": "레이노벤트",
+      "en": "Raynovent"
+    },
+    "ray1225": {
+      "type": "drug",
+      "ko": "RAY1225",
+      "en": "RAY1225"
+    },
+    "abl-bio": {
+      "type": "company",
+      "ko": "에이비엘바이오",
+      "en": "ABL Bio"
+    },
+    "compass": {
+      "type": "company",
+      "ko": "컴퍼스 테라퓨틱스",
+      "en": "Compass Therapeutics"
+    },
+    "tovecimig": {
+      "type": "drug",
+      "ko": "토베시미그",
+      "en": "tovecimig"
     }
   },
   "stories": {
@@ -1525,6 +1555,39 @@
         "entities": [
           "vanda",
           "quimilza",
+          "fda"
+        ]
+      }
+    ],
+    "2026-12-29": [
+      {
+        "cat": "fda",
+        "ko": "길리어드 CAR-T 젠드미야, 다발골수종 FDA 가속승인… 반응률 95%, 확인 시험 남아",
+        "en": "FDA grants accelerated approval to Gilead's CAR-T Zenddmya in multiple myeloma: 95% response rate, confirmatory trial to come",
+        "entities": [
+          "gilead",
+          "zenddmya",
+          "fda"
+        ]
+      },
+      {
+        "cat": "pipeline",
+        "ko": "애브비, 중국 레이노벤트의 2주 1회 비만약 도입… 선급금 1억 5,000만, 최대 22억 달러",
+        "en": "AbbVie licenses Raynovent's every-two-weeks obesity drug: $150M up front, up to $2.2B",
+        "entities": [
+          "abbvie",
+          "raynovent",
+          "ray1225"
+        ]
+      },
+      {
+        "cat": "pipeline",
+        "ko": "에이비엘바이오, 토베시미그 마일스톤 600만 달러 수령… FDA는 새 임상 권고",
+        "en": "ABL Bio to receive a $6M tovecimig milestone as the FDA recommends a new trial",
+        "entities": [
+          "abl-bio",
+          "compass",
+          "tovecimig",
           "fda"
         ]
       }

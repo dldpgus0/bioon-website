@@ -46,7 +46,7 @@ export function ResourceList({ dict, lang, ids }: { dict: Dictionary; lang: stri
                 onClick={() => track("resource_download", { resource: item.id, lang })}
                 className="mt-5 rounded-xl bg-brand py-2.5 text-center text-sm font-semibold text-white hover:opacity-90"
               >
-                {isFile ? t.downloadFile : t.download}
+                {isFile ? t.downloadFile : item.format === "pdf" ? t.downloadPdf : t.download}
                 {!isFile && <span className="sr-only"> ({dict.a11y.newTab})</span>}
               </a>
             ) : open === item.id ? (

@@ -93,6 +93,18 @@
         "title": "AI mock interview",
         "body": "Pick a role and company type for five questions built on BIO:ON issues, with feedback on your Behavioral Interview (STAR) answers."
       }
+    },
+    "deal-casebook-full": {
+      "kind": "resource",
+      "shown": true,
+      "ko": {
+        "title": "K-바이오 딜 케이스북 · 완성판",
+        "body": "원문으로 확인한 기술수출 딜 15건, 딜로 만든 면접 질문 30개, 출처 링크가 달린 딜 DB 엑셀을 담을 예정이에요. 미니판(무료)은 위 자료실에서 받을 수 있어요."
+      },
+      "en": {
+        "title": "K-Bio Deal Casebook · Full edition (Korean)",
+        "body": "15 Korean out-licensing deals checked against company releases and filings, 30 deal-based interview questions, and the deal database in Excel with source links. In Korean."
+      }
     }
   }
 }

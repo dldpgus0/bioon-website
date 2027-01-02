@@ -696,6 +696,11 @@
       "type": "drug",
       "ko": "토베시미그",
       "en": "tovecimig"
+    },
+    "cspc": {
+      "type": "company",
+      "ko": "CSPC",
+      "en": "CSPC"
     }
   },
   "stories": {
@@ -1589,6 +1594,37 @@
           "compass",
           "tovecimig",
           "fda"
+        ]
+      }
+    ],
+    "2027-01-05": [
+      {
+        "cat": "market",
+        "ko": "위고비 미국 정가 675달러로 약 50% 인하… 메디케어 협상가는 274달러",
+        "en": "Wegovy's US list price falls about 50% to $675; Medicare's negotiated price is $274",
+        "entities": [
+          "novo",
+          "wegovy",
+          "cms"
+        ]
+      },
+      {
+        "cat": "market",
+        "ko": "미국, 모든 바이오시밀러를 상호교환 가능으로 인정하는 법 서명… 기존 제품은 2월 말부터",
+        "en": "New US law makes every licensed biosimilar interchangeable, from late February for existing products",
+        "entities": [
+          "fda",
+          "celltrion",
+          "samsung-bioepis"
+        ]
+      },
+      {
+        "cat": "pipeline",
+        "ko": "중국 신약 기술수출 역대 최대… 220건 이상, 최대 약 1,900억 달러",
+        "en": "China's drug licensing hits a record: more than 220 deals worth up to nearly $190B",
+        "entities": [
+          "astrazeneca",
+          "cspc"
         ]
       }
     ]

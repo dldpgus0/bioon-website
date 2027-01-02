@@ -948,5 +948,35 @@
       "에이비엘바이오"
     ],
     "sourceFile": "BIO.ON Insight KO #31.html"
+  },
+  {
+    "lang": "en",
+    "originalNumber": 32,
+    "number": 32,
+    "date": "2027-01-05",
+    "slug": "2027-01-05",
+    "title": "Why does Wegovy have three prices?",
+    "summary": "$675, $349 and $274 are all US prices for a month of Wegovy. Same drug, so why three?",
+    "tags": [
+      "Wegovy pricing",
+      "Biosimilar law",
+      "China licensing"
+    ],
+    "sourceFile": "BIO.ON Insight EN #32.html"
+  },
+  {
+    "lang": "ko",
+    "originalNumber": 32,
+    "number": 32,
+    "date": "2027-01-05",
+    "slug": "2027-01-05",
+    "title": "위고비 가격은 왜 세 개일까?",
+    "summary": "675달러, 349달러, 274달러. 모두 미국에서 위고비 한 달 치에 붙은 가격이에요. 같은 약인데 왜 다를까요?",
+    "tags": [
+      "위고비 가격",
+      "바이오시밀러 법",
+      "중국 기술수출"
+    ],
+    "sourceFile": "BIO.ON Insight KO #32.html"
   }
 ]

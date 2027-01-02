@@ -2030,5 +2030,103 @@
       "렐루트리진",
       "relutrigine"
     ]
+  },
+  "2027-01-05": {
+    "topics": [
+      "access",
+      "obesity",
+      "regulatory",
+      "bd"
+    ],
+    "roles": [
+      "access",
+      "bd",
+      "ra",
+      "cmc"
+    ],
+    "summary": {
+      "ko": [
+        "1월 1일부터 위고비·오젬픽·리벨서스의 미국 정가가 한 달 675달러가 됐어요. 위고비는 약 50% 내린 값이고, 메디케어 협상가는 274달러예요.",
+        "미국에서 FDA 허가를 받은 모든 바이오시밀러를 오리지널과 상호교환 가능한 것으로 인정하는 법이 서명됐어요. 이미 허가된 제품은 2월 말부터 적용돼요.",
+        "2026년 중국 제약·바이오 기업의 해외 기술수출이 220건을 넘고 최대 약 1,900억 달러로 역대 가장 컸어요. 선급금은 120억 달러를 넘었어요."
+      ],
+      "en": [
+        "Since 1 January the US list price of Wegovy, Ozempic and Rybelsus is $675 a month, down about 50% for Wegovy. Medicare's negotiated price for semaglutide is $274.",
+        "A new US law treats every FDA-licensed biosimilar as interchangeable with its original drug. Products already on the market get the status in late February.",
+        "Chinese drugmakers signed more than 220 overseas licensing deals in 2026, worth up to nearly $190 billion, a record. Upfront payments came to more than $12 billion."
+      ]
+    },
+    "questions": {
+      "ko": [
+        "위고비 가격은 왜 여러 개인가요?",
+        "정가와 순가격은 무엇이 다른가요?",
+        "바이오시밀러의 상호교환성이란 무엇인가요?"
+      ],
+      "en": [
+        "Why does Wegovy have several prices?",
+        "What's the difference between list price and net price?",
+        "What does it mean for a biosimilar to be interchangeable?"
+      ]
+    },
+    "keywords": [
+      "노보 노디스크",
+      "Novo Nordisk",
+      "위고비",
+      "Wegovy",
+      "오젬픽",
+      "Ozempic",
+      "리벨서스",
+      "Rybelsus",
+      "세마글루타이드",
+      "semaglutide",
+      "비만",
+      "obesity",
+      "정가",
+      "list price",
+      "WAC",
+      "순가격",
+      "net price",
+      "리베이트",
+      "rebate",
+      "PBM",
+      "메디케어",
+      "Medicare",
+      "약가협상",
+      "price negotiation",
+      "CMS",
+      "바이오시밀러",
+      "biosimilar",
+      "상호교환성",
+      "interchangeability",
+      "의료 연장 및 개선법",
+      "Health Care Extenders and Improvement Act",
+      "셀트리온",
+      "Celltrion",
+      "유플라이마",
+      "Yuflyma",
+      "삼성바이오에피스",
+      "Samsung Bioepis",
+      "하드리마",
+      "Hadlima",
+      "프레스티지바이오파마",
+      "Prestige Biopharma",
+      "중국",
+      "China",
+      "기술수출",
+      "licensing",
+      "아스트라제네카",
+      "AstraZeneca",
+      "CSPC",
+      "선급금",
+      "upfront",
+      "코젠트",
+      "Cogent",
+      "베주클라스티닙",
+      "bezuclastinib",
+      "케이캡",
+      "K-CAB",
+      "테고프라잔",
+      "tegoprazan"
+    ]
   }
 }
